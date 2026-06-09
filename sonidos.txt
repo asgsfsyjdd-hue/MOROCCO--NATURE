@@ -1,0 +1,9 @@
+Audio files for calm background + click sound.
+
+1) Put your music file here and rename to:
+- assets/calm-music.mp3
+
+2) Put your click sound file here and rename to:
+- assets/click.wav
+
+If you don't have audio files, we can use the WebAudio oscillator approach (no files needed), but it won't be real music.
